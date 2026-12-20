@@ -36,3 +36,29 @@
 ---
 
 ⭐ Thanks for visiting my profile!
+
+
+---
+
+## 💻 Languages & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,vscode" />
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=praveenk-devop&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=praveenk-devop&theme=tokyonight" />
+</p>
+
+---
+
+<p align="center">
+  <b>✨ Keep Learning | Keep Building | Keep Growing ✨</b>
+</p>
+
