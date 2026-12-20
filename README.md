@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**praveenk-devop/praveenk-devop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋 I'm Praveen K
 
-Here are some ideas to get you started:
+### 💻 Aspiring Full-Stack Developer | CSE Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Passionate about building projects, learning new technologies, and solving problems through code.
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computer Science and Engineering Student
+- 🌱 Currently learning Full-Stack Development
+- 💡 Interested in Web Development and Python
+- 🎯 Focused on building real-world projects
+- 📚 Always learning and improving my skills
+
+### 🛠️ Tech Stack
+
+- **Languages:** Python, JavaScript
+- **Frontend:** HTML, CSS
+- **Database:** MySQL
+- **Tools:** VS Code, Git, GitHub
+
+### 🎯 Current Goals
+
+- Master Full-Stack Development
+- Build useful projects
+- Improve coding and problem-solving skills
+- Explore Open Source
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/praveenk-devop
+
+---
+
+⭐ Thanks for visiting my profile!
